@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GameVerse - Video Games Hub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="logo">🎮 GameVerse</div>
+    <nav>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Games</a></li>
+        <li><a href="#">Reviews</a></li>
+        <li><a href="#">Community</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>Welcome to GameVerse</h1>
+    <p>Your ultimate hub for the latest and greatest video games.</p>
+    <a href="#" class="btn">Explore Games</a>
+  </section>
+
+  <!-- Featured Games -->
+  <section class="games">
+    <h2>Featured Games</h2>
+    <div class="game-grid">
+      <div class="game-card">
+        <img src="https://via.placeholder.com/300x200" alt="Game 1">
+        <h3>CyberQuest</h3>
+        <p>Enter the futuristic world of CyberQuest.</p>
+      </div>
+      <div class="game-card">
+        <img src="https://via.placeholder.com/300x200" alt="Game 2">
+        <h3>Dragon Slayer</h3>
+        <p>Defeat dragons and become a legendary hero.</p>
+      </div>
+      <div class="game-card">
+        <img src="https://via.placeholder.com/300x200" alt="Game 3">
+        <h3>Racing X</h3>
+        <p>High-speed racing with stunning visuals.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 GameVerse. All rights reserved.</p>
+  </footer>
+</body>
+</html>
